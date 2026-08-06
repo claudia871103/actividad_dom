@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de Tareas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <p class="eyebrow">Hoy</p>
+    <h1>Pendientes</h1>
+  </header>
+
+  <div class="card">
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Añadir una tarea…" autocomplete="off">
+      <button type="submit" class="btn-add" aria-label="Agregar tarea">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </form>
+
+    <div class="stats">
+      <span id="task-count">0 tareas</span>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="pending">Pendientes</button>
+        <button class="filter-btn" data-filter="done">Hechas</button>
+      </div>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <footer>Lista de tareas</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
